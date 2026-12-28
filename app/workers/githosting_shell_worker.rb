@@ -1,21 +1,28 @@
 # frozen_string_literal: true
 
-class GithostingShellWorker
-  include Sidekiq::Worker
+if defined?(Sidekiq)
 
-  sidekiq_options queue: :redmine_git_hosting, retry: false
+  class GithostingShellWorker
+    include Sidekiq::Worker
 
-  def self.maybe_do(command, object, options)
-    args = [command.to_s, object, options]
-    Sidekiq::Queue.new(:redmine_git_hosting).each do |job|
-      return nil if job.args == args
+    sidekiq_options queue: :redmine_git_hosting, retry: false
+
+    def self.maybe_do(command, object, options)
+      args = [command.to_s, object, options]
+      Sidekiq::Queue.new(:redmine_git_hosting).each do |job|
+        return nil if job.args == args
+      end
+
+      perform_async command, object, options
     end
 
-    perform_async command, object, options
+    def perform(command, object, options)
+      logger.info "#{command} | #{object} | #{options}"
+      RedmineGitHosting::GitoliteWrapper.resync_gitolite command, object, **options
+    end
   end
 
-  def perform(command, object, options)
-    logger.info "#{command} | #{object} | #{options}"
-    RedmineGitHosting::GitoliteWrapper.resync_gitolite command, object, **options
+else
+  class GithostingShellWorker
   end
 end
