@@ -10,6 +10,6 @@ FactoryBot.define do
         't5 nicolas@tchoum'
     end
     key_type { 0 }
-    association :user
+    association :user, strategy: :create
   end
 end
