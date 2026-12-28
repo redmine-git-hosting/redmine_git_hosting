@@ -22,18 +22,16 @@ p
 
 p
   label = l :label_gitolite_notify_global_include
-  = additionals_select2_tag 'settings[gitolite_notify_global_include]',
+  = additionals_select_tag 'settings[gitolite_notify_global_include]',
                             options_for_select(gitolite_notify_global_include.map { |mail| [mail, mail] }, gitolite_notify_global_include),
-                            data: gitolite_notify_global_include,
                             multiple: true,
                             placeholder: '+ add email',
                             tags: true
 
 p
   label = l :label_gitolite_notify_global_exclude
-  = additionals_select2_tag 'settings[gitolite_notify_global_exclude]',
+  = additionals_select_tag 'settings[gitolite_notify_global_exclude]',
                             options_for_select(gitolite_notify_global_exclude.map { |mail| [mail, mail] }, gitolite_notify_global_exclude),
-                            data: gitolite_notify_global_exclude,
                             multiple: true,
                             placeholder: '+ add email',
                             tags: true

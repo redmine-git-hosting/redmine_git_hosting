@@ -5,7 +5,7 @@
 ### BREAKING CHANGE
 
 - Redmine 7.0+ is required
-- additionals 4.6.0 is required for https://github.com/alphanodes/additionals/commit/1281a2758539a5146020440c986c306f4bcc2c33
+- additionals 4.7.0 is required
 
 ## 6.1.0 - 2026-12-28
 
