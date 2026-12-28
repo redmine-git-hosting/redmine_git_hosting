@@ -46,7 +46,7 @@ PID_FILE="$PID_DIR/worker_${WORKER_NAME}.pid"
 
 # Do not change these values !
 # See here for more details :
-# https://github.com/jbox-web/redmine_git_hosting/wiki/Configuration-notes#sidekiq--concurrency
+# https://github.com/redmine-git-hosting/redmine_git_hosting/wiki/Configuration-notes#sidekiq--concurrency
 CONCURRENCY=1
 QUEUE="redmine_git_hosting,1"
 

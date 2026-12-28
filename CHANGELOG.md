@@ -77,9 +77,9 @@
 
 ## 1.2.3 - 2017-07-17
 
-* Merge [#640](https://github.com/jbox-web/redmine_git_hosting/pull/640) ([Views] Fix typo while rendering partial repositories/download_revision)
-* Merge [#646](https://github.com/jbox-web/redmine_git_hosting/pull/646) (Fix compatibility with Redmine 3.3)
-* Merge [#663](https://github.com/jbox-web/redmine_git_hosting/pull/663) ([Core] Fix installation of Gitolite3 hooks)
+* Merge [#640](https://github.com/redmine-git-hosting/redmine_git_hosting/pull/640) ([Views] Fix typo while rendering partial repositories/download_revision)
+* Merge [#646](https://github.com/redmine-git-hosting/redmine_git_hosting/pull/646) (Fix compatibility with Redmine 3.3)
+* Merge [#663](https://github.com/redmine-git-hosting/redmine_git_hosting/pull/663) ([Core] Fix installation of Gitolite3 hooks)
 * Improve custom Gitolite hook loading (see `custom_hooks.rb.example` at the root of the project)
 * Fix plugin icon with Redmine 3.4.x
 * Fix author url in sub-uri mode
@@ -89,17 +89,17 @@
 
 ## 1.2.2 - 2016-12-31
 
-* Fix [#472](https://github.com/jbox-web/redmine_git_hosting/issues/472) ([Views] 404 on the "My public keys" link in the user panel)
-* Fix [#526](https://github.com/jbox-web/redmine_git_hosting/issues/526) ([Core] Plugin breaks if gitolite user == redmine user)
-* Fix [#551](https://github.com/jbox-web/redmine_git_hosting/issues/551) ([Core] Make Sidekiq truly optional)
-* Fix [#576](https://github.com/jbox-web/redmine_git_hosting/issues/576) ([Models] Can't add Git Config Key)
-* Fix [#630](https://github.com/jbox-web/redmine_git_hosting/issues/630) ([Core] Use "gitolite query-rc" to get Gitolite variables)
-* Fix [#632](https://github.com/jbox-web/redmine_git_hosting/issues/632) ([Core] Mirroring does not work on git push)
-* Merge [#581](https://github.com/jbox-web/redmine_git_hosting/pull/581) (Fix [#472](https://github.com/jbox-web/redmine_git_hosting/issues/472) by amelentjev)
-* Merge [#621](https://github.com/jbox-web/redmine_git_hosting/pull/621) ([Routes] Mount grack under http_server_subdir)
-* Merge [#624](https://github.com/jbox-web/redmine_git_hosting/pull/624) ([Translations] Add Spanish translation)
-* Merge [#634](https://github.com/jbox-web/redmine_git_hosting/pull/634) ([Views] Added missing mandatory param for partial repositories/download_revision)
-* Merge [#636](https://github.com/jbox-web/redmine_git_hosting/pull/636) ([Doc] "Remove user ID from Gitolite identifier" requires a restart)
+* Fix [#472](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/472) ([Views] 404 on the "My public keys" link in the user panel)
+* Fix [#526](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/526) ([Core] Plugin breaks if gitolite user == redmine user)
+* Fix [#551](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/551) ([Core] Make Sidekiq truly optional)
+* Fix [#576](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/576) ([Models] Can't add Git Config Key)
+* Fix [#630](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/630) ([Core] Use "gitolite query-rc" to get Gitolite variables)
+* Fix [#632](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/632) ([Core] Mirroring does not work on git push)
+* Merge [#581](https://github.com/redmine-git-hosting/redmine_git_hosting/pull/581) (Fix [#472](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/472) by amelentjev)
+* Merge [#621](https://github.com/redmine-git-hosting/redmine_git_hosting/pull/621) ([Routes] Mount grack under http_server_subdir)
+* Merge [#624](https://github.com/redmine-git-hosting/redmine_git_hosting/pull/624) ([Translations] Add Spanish translation)
+* Merge [#634](https://github.com/redmine-git-hosting/redmine_git_hosting/pull/634) ([Views] Added missing mandatory param for partial repositories/download_revision)
+* Merge [#636](https://github.com/redmine-git-hosting/redmine_git_hosting/pull/636) ([Doc] "Remove user ID from Gitolite identifier" requires a restart)
 * Fix repo url in Gitolite hooks
 * Fix nil data case when loading custom settings from empty file
 * Allow to load plugin settings from a file in Redmine root (should ease deployment and upgrades)
@@ -110,19 +110,19 @@
 
 ## 1.2.1 - 2016-07-25
 
-* Fix [#524](https://github.com/jbox-web/redmine_git_hosting/issues/524) ([DB] Index too long)
-* Fix [#533](https://github.com/jbox-web/redmine_git_hosting/issues/533) ([Views] About readme.md preview feature)
-* Fix [#541](https://github.com/jbox-web/redmine_git_hosting/issues/541) ([Core] SSH/Gitolite server host on 1.2)
-* Fix [#553](https://github.com/jbox-web/redmine_git_hosting/issues/553) ([Controllers] Protected branches user list never updated. Mass-assign warning.)
-* Fix [#569](https://github.com/jbox-web/redmine_git_hosting/issues/569) ([Core] Connection refused when sshd doesn't listen on default port)
-* Merge [#583](https://github.com/jbox-web/redmine_git_hosting/pull/583) ([Core] force UTF-8 encoding for tags and branches)
-* Merge [#600](https://github.com/jbox-web/redmine_git_hosting/pull/600) ([Core] Improve performance)
+* Fix [#524](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/524) ([DB] Index too long)
+* Fix [#533](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/533) ([Views] About readme.md preview feature)
+* Fix [#541](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/541) ([Core] SSH/Gitolite server host on 1.2)
+* Fix [#553](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/553) ([Controllers] Protected branches user list never updated. Mass-assign warning.)
+* Fix [#569](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/569) ([Core] Connection refused when sshd doesn't listen on default port)
+* Merge [#583](https://github.com/redmine-git-hosting/redmine_git_hosting/pull/583) ([Core] force UTF-8 encoding for tags and branches)
+* Merge [#600](https://github.com/redmine-git-hosting/redmine_git_hosting/pull/600) ([Core] Improve performance)
 
 ## 1.2.0 - 2015-11-18
 
-* Enhance protected branches permissions support : [#389](https://github.com/jbox-web/redmine_git_hosting/issues/389), [#414](https://github.com/jbox-web/redmine_git_hosting/issues/414)
-* Add support for [Gitolite options](https://gitolite.com/gitolite/options.html) : [#415](https://github.com/jbox-web/redmine_git_hosting/issues/415)
-* Enhance global repository access : [#465](https://github.com/jbox-web/redmine_git_hosting/issues/465). You can now choose if Redmine has RW access on all repositories.
+* Enhance protected branches permissions support : [#389](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/389), [#414](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/414)
+* Add support for [Gitolite options](https://gitolite.com/gitolite/options.html) : [#415](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/415)
+* Enhance global repository access : [#465](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/465). You can now choose if Redmine has RW access on all repositories.
 * Improve validation of plugin settings. Validation errors are now displayed in the view.
 * Use our own Rack implementation to render Gitolite hooks
 * Fix [push over HTTP](http://redmine-git-hosting.io/troubleshooting/#hook-errors-while-pushing-over-https)
@@ -137,37 +137,37 @@
 
 ## 1.1.4 - 2015-10-01
 
-* Merge [#505](https://github.com/jbox-web/redmine_git_hosting/pull/505) ([Core] Added an error message in case that something as broken the temp directory)
+* Merge [#505](https://github.com/redmine-git-hosting/redmine_git_hosting/pull/505) ([Core] Added an error message in case that something as broken the temp directory)
 * Fix #<TypeError: no implicit conversion of nil into String> when triggers are enabled on PostReceiveUrls and pushing on a non-triggering branch
 * Fix #<TypeError: no implicit conversion of nil into String> when triggers (refspec) are enabled on RepositoryMirrors and pushing on a non-triggering branch
 
 ## 1.1.3 - 2015-08-30
 
-* Merge [#350](https://github.com/jbox-web/redmine_git_hosting/pull/350) ([Core] return [] if error occured on branches or tags check)
-* Fix [#472](https://github.com/jbox-web/redmine_git_hosting/issues/472) ([Views] 404 on the "My public keys" link in the user panel when Redmine is installed in a subpath)
-* Fix [#484](https://github.com/jbox-web/redmine_git_hosting/issues/484) ([Core] Error 500 on repository creation & edit)
-* Fix [#501](https://github.com/jbox-web/redmine_git_hosting/issues/501) ([Controllers] Download Git Revision Archive for Anonymous user redirect to login page)
-* Fix [#502](https://github.com/jbox-web/redmine_git_hosting/issues/502) ([Core] Issues with Git 1.7.1)
+* Merge [#350](https://github.com/redmine-git-hosting/redmine_git_hosting/pull/350) ([Core] return [] if error occured on branches or tags check)
+* Fix [#472](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/472) ([Views] 404 on the "My public keys" link in the user panel when Redmine is installed in a subpath)
+* Fix [#484](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/484) ([Core] Error 500 on repository creation & edit)
+* Fix [#501](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/501) ([Controllers] Download Git Revision Archive for Anonymous user redirect to login page)
+* Fix [#502](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/502) ([Core] Issues with Git 1.7.1)
 
 ## 1.1.2 - 2015-08-21
 
-* Fix [#459](https://github.com/jbox-web/redmine_git_hosting/issues/459) ([Install] Undefined method `urls_order' for #RepositoryGitExtra during migrations)
-* Merge [#491](https://github.com/jbox-web/redmine_git_hosting/pull/491) ([Views] Fix css spacer bug for compatibility with core css)
+* Fix [#459](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/459) ([Install] Undefined method `urls_order' for #RepositoryGitExtra during migrations)
+* Merge [#491](https://github.com/redmine-git-hosting/redmine_git_hosting/pull/491) ([Views] Fix css spacer bug for compatibility with core css)
 
 ## 1.1.1 - 2015-06-29
 
 * Display Rugged infos in Config test tab
 * Display Rugged features status (present/absent) in Config test tab
 * Bump gitolite-rugged to v1.1.1 (Use HTTPs instead of Git protocol to download rugged gem)
-* Add [#464](https://github.com/jbox-web/redmine_git_hosting/pull/464) ([Views] Fix display of git_annex urls)
-* Add [#466](https://github.com/jbox-web/redmine_git_hosting/pull/466) ([Core] In case of git command failure, log the actual command line)
+* Add [#464](https://github.com/redmine-git-hosting/redmine_git_hosting/pull/464) ([Views] Fix display of git_annex urls)
+* Add [#466](https://github.com/redmine-git-hosting/redmine_git_hosting/pull/466) ([Core] In case of git command failure, log the actual command line)
 
 ## 1.1.0 - 2015-06-06
 
-* Add [#417](https://github.com/jbox-web/redmine_git_hosting/issues/417) ([Views] Define order of repository urls)
-* Add [#426](https://github.com/jbox-web/redmine_git_hosting/issues/426) ([Views] Direct link to repository settings page on sidebar)
-* Add [#427](https://github.com/jbox-web/redmine_git_hosting/issues/427) ([Views] Back to settings/repositories on repositories/edit page)
-* Add [#431](https://github.com/jbox-web/redmine_git_hosting/issues/431) ([Core] Add support for Redmine/Gitolite splitted configuration)
+* Add [#417](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/417) ([Views] Define order of repository urls)
+* Add [#426](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/426) ([Views] Direct link to repository settings page on sidebar)
+* Add [#427](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/427) ([Views] Back to settings/repositories on repositories/edit page)
+* Add [#431](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/431) ([Core] Add support for Redmine/Gitolite splitted configuration)
 * Add ```resync_ssh_keys``` Rake command (thx Hugodby)
 * Use ```Etc``` Ruby module to find out Gitolite user home dir (instead of doing ```eval``` with sudo)
 * Rework mirroring key installation
@@ -182,7 +182,7 @@
 
 ## 1.0.7 - 2015-06-06
 
-* Fix [#450](https://github.com/jbox-web/redmine_git_hosting/issues/450) (Github webhook return 404 error)
+* Fix [#450](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/450) (Github webhook return 404 error)
 * Display Rugged infos in Config test tab
 
 ## 1.0.6 - 2015-06-04
@@ -191,25 +191,25 @@
 
 ## 1.0.5 - 2015-05-31
 
-* Fix [#418](https://github.com/jbox-web/redmine_git_hosting/issues/418) ([Rugged] On delete deploy key: Rugged::NetworkError)
-* Fix [#430](https://github.com/jbox-web/redmine_git_hosting/issues/430) ([User] Error when trying to update user details)
+* Fix [#418](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/418) ([Rugged] On delete deploy key: Rugged::NetworkError)
+* Fix [#430](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/430) ([User] Error when trying to update user details)
 
 ## 1.0.4 - 2015-04-10
 
-* Fix [#404](https://github.com/jbox-web/redmine_git_hosting/issues/404) ([Git cache] "Until next commit" param is broken for Redis adapter)
-* Fix [#406](https://github.com/jbox-web/redmine_git_hosting/issues/406) ([Protected Branch] Protected Branch Name Must be Unique Across Projects)
-* Fix [#407](https://github.com/jbox-web/redmine_git_hosting/issues/407) ([Protected Branch] 500 Error rearranging protected branches)
-* Fix [#413](https://github.com/jbox-web/redmine_git_hosting/issues/413) ([Repository view] Missing repo source in repo instructions)
-* Add [#410](https://github.com/jbox-web/redmine_git_hosting/issues/410) ([Protected Branch] Gray protected branches if not enabled by repo flag)
+* Fix [#404](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/404) ([Git cache] "Until next commit" param is broken for Redis adapter)
+* Fix [#406](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/406) ([Protected Branch] Protected Branch Name Must be Unique Across Projects)
+* Fix [#407](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/407) ([Protected Branch] 500 Error rearranging protected branches)
+* Fix [#413](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/413) ([Repository view] Missing repo source in repo instructions)
+* Add [#410](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/410) ([Protected Branch] Gray protected branches if not enabled by repo flag)
 
 ## 1.0.3 - 2015-04-01
 
-* Fix [#322](https://github.com/jbox-web/redmine_git_hosting/issues/322) ([Statistics view] PG::GroupingError: ERROR: column "changesets.id" must appear in the GROUP BY clause)
-* Fix [#334](https://github.com/jbox-web/redmine_git_hosting/issues/334) ([Translations] English locale file still contains French messages)
-* Fix [#383](https://github.com/jbox-web/redmine_git_hosting/issues/383) ([Statistics view] Mysql2::Error: Unknown column 'changes.commit_date' in 'order clause')
-* Fix [#384](https://github.com/jbox-web/redmine_git_hosting/issues/384) (```rake redmine_git_hosting:fetch_changesets``` doesn't clear cache)
-* Fix [#385](https://github.com/jbox-web/redmine_git_hosting/issues/385) ([Statistics view] Commits and changes lines are shifted)
-* Fix [#401](https://github.com/jbox-web/redmine_git_hosting/issues/401) ([Git cache] "Until next commit" param is broken)
+* Fix [#322](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/322) ([Statistics view] PG::GroupingError: ERROR: column "changesets.id" must appear in the GROUP BY clause)
+* Fix [#334](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/334) ([Translations] English locale file still contains French messages)
+* Fix [#383](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/383) ([Statistics view] Mysql2::Error: Unknown column 'changes.commit_date' in 'order clause')
+* Fix [#384](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/384) (```rake redmine_git_hosting:fetch_changesets``` doesn't clear cache)
+* Fix [#385](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/385) ([Statistics view] Commits and changes lines are shifted)
+* Fix [#401](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/401) ([Git cache] "Until next commit" param is broken)
 * DRY controllers
 * Improve permissions checking
 * Improve tests on controllers
@@ -217,11 +217,11 @@
 * Rework Repository URLs rendering
 * Extract some views helpers to Redmine Bootstrap Kit plugin
 * Fix TagIt loading for ProtectedBranches
-* Add the '@all' repository in ```gitolite.conf``` when auto create README file is enabled (from [#338](https://github.com/jbox-web/redmine_git_hosting/issues/338))
+* Add the '@all' repository in ```gitolite.conf``` when auto create README file is enabled (from [#338](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/338))
 * Remove useless ```:gitolite_log_split``` params
 * Improve GitCache lookup performance (for Database and Redis adapters)
 * Improve Statistics rendering performance
-* Test the plugin with Redmine latest stable branch to prevent/anticipate [this kind of bug](https://github.com/jbox-web/redmine_git_hosting/issues/387)
+* Test the plugin with Redmine latest stable branch to prevent/anticipate [this kind of bug](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/387)
 * Update install doc
 * Update migration doc
 
@@ -244,15 +244,15 @@ redmine$ rm -rf *
 
 ## 1.0.2 - 2015-03-14
 
-* Merge [#348](https://github.com/jbox-web/redmine_git_hosting/pull/348) (Use Redmine setting for Git command)
-* Fix [#345](https://github.com/jbox-web/redmine_git_hosting/issues/345) (HTTPS Push, Popen : wrong number of arguments, Ruby 1.9 compatibility)
-* Fix [#351](https://github.com/jbox-web/redmine_git_hosting/issues/351) (undefined method `split' for nil:NilClass)
-* Fix [#354](https://github.com/jbox-web/redmine_git_hosting/issues/354) (Input string is longer than NAMEDATALEN / index too long)
-* Fix [#358](https://github.com/jbox-web/redmine_git_hosting/issues/358) (undefined method `join' for nil:NilClass)
-* Fix [#364](https://github.com/jbox-web/redmine_git_hosting/issues/364) (Gitolite hook silently fails on HTTP redirect)
-* Fix [#368](https://github.com/jbox-web/redmine_git_hosting/issues/368) ("My public keys" link is still missing the subpath)
-* Fix [#375](https://github.com/jbox-web/redmine_git_hosting/issues/375) (SmartHTTP link is not properly generated when Redmine is installed in a sub-path)
-* Fix [#377](https://github.com/jbox-web/redmine_git_hosting/issues/377) ("Git user is able to sudo to Redmine user?" fails with non-login shell)
+* Merge [#348](https://github.com/redmine-git-hosting/redmine_git_hosting/pull/348) (Use Redmine setting for Git command)
+* Fix [#345](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/345) (HTTPS Push, Popen : wrong number of arguments, Ruby 1.9 compatibility)
+* Fix [#351](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/351) (undefined method `split' for nil:NilClass)
+* Fix [#354](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/354) (Input string is longer than NAMEDATALEN / index too long)
+* Fix [#358](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/358) (undefined method `join' for nil:NilClass)
+* Fix [#364](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/364) (Gitolite hook silently fails on HTTP redirect)
+* Fix [#368](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/368) ("My public keys" link is still missing the subpath)
+* Fix [#375](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/375) (SmartHTTP link is not properly generated when Redmine is installed in a sub-path)
+* Fix [#377](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/377) ("Git user is able to sudo to Redmine user?" fails with non-login shell)
 * Fix "undefined method `identifier' for nil:NilClass" when migrating to v1
 * Add Redmine 3.x compatibility
 * Update Redmine installer script for Travis builds
@@ -282,11 +282,11 @@ We highly recommend that you upgrade to Ruby 2.1 or 2.0.0 as soon as possible.
 ## 1.0.1 - 2015-02-23
 
 * Fix archive name in DownloadGitRevision
-* Fix [#331](https://github.com/jbox-web/redmine_git_hosting/issues/331) (Internal Server Error on user details)
-* Fix [#335](https://github.com/jbox-web/redmine_git_hosting/issues/335) (gitolite-rugged can handle subdirectories for config file, just pass them)
-* Fix [#336](https://github.com/jbox-web/redmine_git_hosting/issues/336) (TypeError no implicit conversion of nil into Array, fix 404/500 errors in repository views)
-* Fix [#340](https://github.com/jbox-web/redmine_git_hosting/issues/340) (Invalid public key link)
-* Fix [#344](https://github.com/jbox-web/redmine_git_hosting/issues/344) (Add a warning if Repository::Xitolite is disabled on repository auto-create)
+* Fix [#331](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/331) (Internal Server Error on user details)
+* Fix [#335](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/335) (gitolite-rugged can handle subdirectories for config file, just pass them)
+* Fix [#336](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/336) (TypeError no implicit conversion of nil into Array, fix 404/500 errors in repository views)
+* Fix [#340](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/340) (Invalid public key link)
+* Fix [#344](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/344) (Add a warning if Repository::Xitolite is disabled on repository auto-create)
 
 * Add link to repositories in Project overview
 
@@ -303,7 +303,7 @@ There are some major changes that should solve a lot of issues :
 That means that you can have standard Redmine Git repositories as before and Gitolite repositories in the **same time**.
 *Note that only Gitolite repositories have advanced features (mirrors, post urls, etc...).*
 
-* The second major change concerns the Storage strategy already discussed [here](https://github.com/jbox-web/redmine_git_hosting/issues/199).
+* The second major change concerns the Storage strategy already discussed [here](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/199).
 ```unique_repo_identifier``` and ```hierarchical_organisation``` are now combined in a single param : ```hierarchical_organisation```.
 
 * And finally the third major change is the switch to [gitolite-rugged](https://github.com/oliverguenther/gitolite-rugged) thanks to Oliver Günther.
@@ -323,17 +323,17 @@ That means that you can have standard Redmine Git repositories as before and Git
 * new GitCache adapters : Memcached and Redis (faster than the current database adapter)
 * GitoliteHooks DSL to install your own Gitolite hooks globally
 * Support for GitAnnex repositories
-* [Support for branch permission / protected branches](https://github.com/jbox-web/redmine_git_hosting/issues/86)
-* Add rake tasks for a fully automated install [#303](https://github.com/jbox-web/redmine_git_hosting/issues/303)
+* [Support for branch permission / protected branches](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/86)
+* Add rake tasks for a fully automated install [#303](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/303)
 
 **Fixes :**
 
 * Hooks URL should be configurable
-* Fix [#223](https://github.com/jbox-web/redmine_git_hosting/pull/223) (fix https:// notifications if TLSvX is mandatory)
-* Fix [#240](https://github.com/jbox-web/redmine_git_hosting/issues/240) (Allow modification of the gitolite-admin repository from a different location)
-* Fix [#286](https://github.com/jbox-web/redmine_git_hosting/issues/286) (Link to "my public keys" is shown even if right is not granted)
-* Fix [#310](https://github.com/jbox-web/redmine_git_hosting/issues/310) (compatibility with redmine_scm_creator plugin)
-* Fix [#311](https://github.com/jbox-web/redmine_git_hosting/issues/311) (mirror repository URLs should permit dots in repository path)
+* Fix [#223](https://github.com/redmine-git-hosting/redmine_git_hosting/pull/223) (fix https:// notifications if TLSvX is mandatory)
+* Fix [#240](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/240) (Allow modification of the gitolite-admin repository from a different location)
+* Fix [#286](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/286) (Link to "my public keys" is shown even if right is not granted)
+* Fix [#310](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/310) (compatibility with redmine_scm_creator plugin)
+* Fix [#311](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/311) (mirror repository URLs should permit dots in repository path)
 * Purge RecycleBin on fetch_changesets ([Configuration notes]({{ site.baseurl }}/configuration/notes/#empty-recycle-bin-periodically))
 
 **Other :**
@@ -368,9 +368,9 @@ gitolite-admin.git/
 
 ## 0.7.10 - 2015-01-26
 
-* Fix [#324](https://github.com/jbox-web/redmine_git_hosting/issues/324) (Unable to flag repository as Main)
-* Fix [#326](https://github.com/jbox-web/redmine_git_hosting/issues/326) (Error occurred while loading the routes definition)
-* Fix [#329](https://github.com/jbox-web/redmine_git_hosting/issues/329) ("internal Error" when trying to edit a newly created repo)
+* Fix [#324](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/324) (Unable to flag repository as Main)
+* Fix [#326](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/326) (Error occurred while loading the routes definition)
+* Fix [#329](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/329) ("internal Error" when trying to edit a newly created repo)
 
 **Notes :**
 
@@ -388,9 +388,9 @@ gitolite-admin.git/
 
 ## 0.7.9 - 2014-12-29
 
-* Fix [#218](https://github.com/jbox-web/redmine_git_hosting/issues/218) (I18n warnings)
-* Fix [#288](https://github.com/jbox-web/redmine_git_hosting/issues/288) (wrong deployment key identifier attribution that may lead to a security issue)
-* Fix [#317](https://github.com/jbox-web/redmine_git_hosting/issues/317) (inconsistent url's of hierarchical repositories in sub-projects)
+* Fix [#218](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/218) (I18n warnings)
+* Fix [#288](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/288) (wrong deployment key identifier attribution that may lead to a security issue)
+* Fix [#317](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/317) (inconsistent url's of hierarchical repositories in sub-projects)
 * gitolite-admin is a forbiden repository identifier
 * Fix ActiveRecord translations
 * Better handling of errors on git commit
@@ -399,10 +399,10 @@ gitolite-admin.git/
 ## 0.7.8 - 2014-11-08
 
 * Fix collision in method name with Redmine Jenkins Plugin
-* Backport patch from [pull #266](https://github.com/jbox-web/redmine_git_hosting/pull/266)
-* Fix [#246](https://github.com/jbox-web/redmine_git_hosting/issues/246) (init.rb - config values not taken)
-* Fix [#258](https://github.com/jbox-web/redmine_git_hosting/issues/258) (wrong hook installation place on gitolite 3.x)
-* Fix [#289](https://github.com/jbox-web/redmine_git_hosting/issues/289) (url to wiki goes nowhere)
+* Backport patch from [pull #266](https://github.com/redmine-git-hosting/redmine_git_hosting/pull/266)
+* Fix [#246](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/246) (init.rb - config values not taken)
+* Fix [#258](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/258) (wrong hook installation place on gitolite 3.x)
+* Fix [#289](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/289) (url to wiki goes nowhere)
 
 **Notes :**
 
@@ -421,8 +421,8 @@ You'll also have to update your ```.gitolite.rc``` accordingly :
 
 ## 0.7.7 - 2014-09-10
 
-* Merge [#259](https://github.com/jbox-web/redmine_git_hosting/pull/259) (Some (very old) repositories have been indentified as empty)
-* Merge [#223](https://github.com/jbox-web/redmine_git_hosting/pull/223) (Fix https:// notifications if TLSvX is mandatory #223)
+* Merge [#259](https://github.com/redmine-git-hosting/redmine_git_hosting/pull/259) (Some (very old) repositories have been indentified as empty)
+* Merge [#223](https://github.com/redmine-git-hosting/redmine_git_hosting/pull/223) (Fix https:// notifications if TLSvX is mandatory #223)
 * Bump to jbox-gitolite 1.2.6 which depends on [gitlab-grit 2.7.1](https://github.com/gitlabhq/grit/blob/master/History.txt)
 
 **Notes :**
@@ -452,41 +452,41 @@ Until this version, the plugin silently failed when pushing data to Gitolite Adm
 ## 0.7.6 - 2014-07-17
 
 * Bump to jbox-gitolite 1.2.3 which depends on [gitlab-grit 2.7.0](https://github.com/gitlabhq/grit/blob/master/History.txt)
-* Fix [#207](https://github.com/jbox-web/redmine_git_hosting/issues/207) (gitolite-admin does not sync anymore) and his brothers
+* Fix [#207](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/207) (gitolite-admin does not sync anymore) and his brothers
 
 ## 0.7.5 - 2014-07-14
 
-* Fix [#226](https://github.com/jbox-web/redmine_git_hosting/issues/226) (unable to download revision if branch has a '/' in the name)
-* Fix [#230](https://github.com/jbox-web/redmine_git_hosting/issues/230) (Unwanted access to gitolite-admin repository)
+* Fix [#226](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/226) (unable to download revision if branch has a '/' in the name)
+* Fix [#230](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/230) (Unwanted access to gitolite-admin repository)
 
 ## 0.7.4 - 2014-07-04
 
-* Fix [#184](https://github.com/jbox-web/redmine_git_hosting/issues/184 ) (truncated Bootstrap Switches)
-* Fix [#211](https://github.com/jbox-web/redmine_git_hosting/issues/211) (mixed up dates in contributors statistics graph)
-* Fix [#215](https://github.com/jbox-web/redmine_git_hosting/issues/215) (application.css conflicts)
-* Fix [#225](https://github.com/jbox-web/redmine_git_hosting/issues/225) (unable to set new repository deployment credentials)
+* Fix [#184](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/184 ) (truncated Bootstrap Switches)
+* Fix [#211](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/211) (mixed up dates in contributors statistics graph)
+* Fix [#215](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/215) (application.css conflicts)
+* Fix [#225](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/225) (unable to set new repository deployment credentials)
 * Set extra_info field when auto-creating repo with project
 
 ## 0.7.3 - 2014-06-11
 
-* Fix [#144](https://github.com/jbox-web/redmine_git_hosting/issues/144) (redcarpet dependency)
+* Fix [#144](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/144) (redcarpet dependency)
 * Bump to jbox-gitolite 1.2.2
 * Fix files changements in Github payload (files added, deleted, modified)
 * Use repository name in Github payload
 * Add pusher informations in Github payload
 * Show Redmine fields in repository/edit
-* Fix [#186](https://github.com/jbox-web/redmine_git_hosting/issues/186) (post-receive doesn't pass multiple lines through from STDIN)
+* Fix [#186](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/186) (post-receive doesn't pass multiple lines through from STDIN)
 * Fetch changesets after repository creation/restore
 * Fix repository content overwrite on repo creation with README file and repository not empty
 
 **Notes :**
 
-You're invited to take a look at this [post](https://github.com/jbox-web/redmine_git_hosting/issues/199).
+You're invited to take a look at this [post](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/199).
 
 ## 0.7.2 - 2014-04-16
 
-* Fix [#160](https://github.com/jbox-web/redmine_git_hosting/issues/160)
-* Fix [#169](https://github.com/jbox-web/redmine_git_hosting/issues/169)
+* Fix [#160](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/160)
+* Fix [#169](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/169)
 
 ## 0.7.1 - 2014-04-14
 
@@ -495,7 +495,7 @@ You're invited to take a look at this [post](https://github.com/jbox-web/redmine
 * Remove SSH config file dependency
 * Fix log redirection on Automatic Repository Initialization
 * Fix plugin portability (use env instead of export)
-* Fix layout bug in header navigation ([#162](https://github.com/jbox-web/redmine_git_hosting/pull/162)) (thanks soeren-helbig)
+* Fix layout bug in header navigation ([#162](https://github.com/redmine-git-hosting/redmine_git_hosting/pull/162)) (thanks soeren-helbig)
 * Fix projects update on locking/unlocking user
 * Various small fixes
 * Use last version of [jbox-gitolite](http://rubygems.org/gems/jbox-gitolite) gem (1.1.11)

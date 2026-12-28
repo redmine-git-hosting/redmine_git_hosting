@@ -1,7 +1,7 @@
-# ![logo](https://raw.github.com/jbox-web/redmine_git_hosting/gh-pages/images/git_logo.png) Redmine Git Hosting Plugin
+# ![logo](https://raw.github.com/redmine-git-hosting/redmine_git_hosting/gh-pages/images/git_logo.png) Redmine Git Hosting Plugin
 
-[![GitHub license](https://img.shields.io/github/license/jbox-web/redmine_git_hosting.svg)](https://github.com/jbox-web/redmine_git_hosting/blob/devel/LICENSE)
-[![GitHub release](https://img.shields.io/github/release/jbox-web/redmine_git_hosting.svg)](https://github.com/jbox-web/redmine_git_hosting/releases/latest)
+[![GitHub license](https://img.shields.io/github/license/redmine-git-hosting/redmine_git_hosting.svg)](https://github.com/redmine-git-hosting/redmine_git_hosting/blob/devel/LICENSE)
+[![GitHub release](https://img.shields.io/github/release/redmine-git-hosting/redmine_git_hosting.svg)](https://github.com/redmine-git-hosting/redmine_git_hosting/releases/latest)
 [![Brakeman security tests](../../workflows/Run%20Brakeman/badge.svg)](../../actions/workflows/brakeman.yml)
 [![Rubocop](../../workflows/Run%20RuboCop/badge.svg)](../../actions/workflows/rubocop.yml)
 [![StyleLint](../../workflows/Run%20StyleLint/badge.svg)](../../actions/workflows/stylelint.yml)
@@ -21,7 +21,7 @@ Read the documentation and more on the [project's website](http://redmine-git-ho
 
 ## Contributors
 
-A big thank to [them](https://github.com/jbox-web/redmine_git_hosting/blob/master/AUTHORS) for their contribution!
+A big thank to [them](https://github.com/redmine-git-hosting/redmine_git_hosting/blob/master/AUTHORS) for their contribution!
 
 ## Contribute
 

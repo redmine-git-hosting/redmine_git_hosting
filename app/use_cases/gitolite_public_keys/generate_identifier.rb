@@ -38,7 +38,7 @@ module GitolitePublicKeys
       [user.gitolite_identifier, '@', 'redmine_', tag].join
     end
 
-    # Fix https://github.com/jbox-web/redmine_git_hosting/issues/288
+    # Fix https://github.com/redmine-git-hosting/redmine_git_hosting/issues/288
     # Getting user deployment keys count is not sufficient to assure uniqueness of
     # deployment key identifier. So we need an 'external' counter to increment the global count
     # while a key with this identifier exists.
