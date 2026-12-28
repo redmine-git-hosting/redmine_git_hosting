@@ -1,6 +1,6 @@
 # Changelog
 
-## 7.0.0 - 2026-XX-XX
+## 7.0.0 - 2026-12-28
 
 ### BREAKING CHANGE
 

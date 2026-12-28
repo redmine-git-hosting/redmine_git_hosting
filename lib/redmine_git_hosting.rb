@@ -6,7 +6,7 @@ Redmine::Scm::Base.add 'Xitolite'
 module RedmineGitHosting
   extend self
 
-  VERSION = '6.1.0'
+  VERSION = '7.0.0'
 
   # Load RedminePluginLoader
   extend RedminePluginLoader
