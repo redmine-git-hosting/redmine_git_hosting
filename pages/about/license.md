@@ -3,7 +3,7 @@ title: Copyrights & License
 permalink: /about/license/
 ---
 
-Redmine Git Hosting is completely free and open source and released under the [MIT License](https://github.com/jbox-web/redmine_git_hosting/blob/devel/LICENSE).
+Redmine Git Hosting is completely free and open source and released under the [MIT License](https://github.com/redmine-git-hosting/redmine_git_hosting/blob/devel/LICENSE).
 
 Copyright (c) 2016-2017 Nicolas Rodriguez (nicoladmin@free.fr)
 

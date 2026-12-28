@@ -17,4 +17,4 @@ SSH Keys should be unique, that is, the keys you set in Redmine **should not** a
 
 At this point, the plugin should work. If not, take a look here : [Troubleshooting]({{ site.baseurl }}/troubleshooting/).
 
-[Let me know if it works ! (or not)](https://github.com/jbox-web/redmine_git_hosting/issues/339)
+[Let me know if it works ! (or not)](https://github.com/redmine-git-hosting/redmine_git_hosting/issues/339)

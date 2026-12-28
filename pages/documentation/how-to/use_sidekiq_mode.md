@@ -39,7 +39,7 @@ To execute them you must now run the Sidekiq worker.
 #### **(step 4)** Run Sidekiq worker
 ***
 
-A startup script [```contrib/scripts/sidekiq_git_hosting.sh```](https://github.com/jbox-web/redmine_git_hosting/blob/devel/contrib/scripts/sidekiq_git_hosting.sh) is provided by the plugin.
+A startup script [```contrib/scripts/sidekiq_git_hosting.sh```](https://github.com/redmine-git-hosting/redmine_git_hosting/blob/devel/contrib/scripts/sidekiq_git_hosting.sh) is provided by the plugin.
 
 You should place this script in Redmine user's home bin dir like : ```/home/redmine/bin/sidekiq_git_hosting.sh```.
 

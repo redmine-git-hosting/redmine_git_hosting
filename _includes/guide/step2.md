@@ -12,7 +12,7 @@ Assuming that you have Redmine installed :
 
     # Then Redmine Git Hosting plugin
     redmine$ cd REDMINE_ROOT/plugins
-    redmine$ git clone https://github.com/jbox-web/redmine_git_hosting.git
+    redmine$ git clone https://github.com/redmine-git-hosting/redmine_git_hosting.git
     # last release version is broken, use master branch till next version released!
     # redmine$ cd redmine_git_hosting/
     # redmine$ git checkout {{ site.data.project.release.version }}

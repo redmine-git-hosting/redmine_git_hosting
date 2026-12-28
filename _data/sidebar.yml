@@ -43,7 +43,7 @@ entries:
     - title: About
       items:
         - title: Releases
-          url: https://github.com/jbox-web/redmine_git_hosting/releases
+          url: https://github.com/redmine-git-hosting/redmine_git_hosting/releases
         - title: License
           url: /about/license/
         - title: How to contribute?
