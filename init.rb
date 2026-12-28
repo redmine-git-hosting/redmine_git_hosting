@@ -2,6 +2,9 @@
 
 $LOAD_PATH.unshift "#{File.dirname __FILE__}/lib"
 
+loader = RedminePluginKit::Loader.new plugin_id: 'redmine_git_hosting'
+loader.extends %w[dashboard_blocks]
+
 Redmine::Plugin.register :redmine_git_hosting do
   name        'Redmine Git Hosting Plugin'
   author      'A lot of people! A big thank to them for their contribution!'
@@ -57,7 +60,7 @@ Redmine::Plugin.register :redmine_git_hosting do
        parent: :new_object
 
   begin
-    requires_redmine_plugin :additionals, version_or_higher: '3.0.3'
+    requires_redmine_plugin :additionals, version_or_higher: '4.7.0'
   rescue Redmine::PluginNotFound
     raise 'Please install additionals plugin (https://github.com/alphanodes/additionals)'
   end
