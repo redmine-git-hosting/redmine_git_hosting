@@ -7,6 +7,16 @@
 - Redmine 7.0+ is required
 - additionals 4.6.0 is required for https://github.com/alphanodes/additionals/commit/1281a2758539a5146020440c986c306f4bcc2c33
 
+## 6.1.0 - 2026-12-28
+
+### Added
+
+- Support for Redmine 5.1, 6.0 and 6.1
+
+### Changed
+
+- **Important security fix** to avoid leaking SSH keys
+
 ## 6.0.1 - 2022-11-04
 
 ### Changed
