@@ -10,6 +10,8 @@ topnav:
       url: /get_started/
     - title: Documentation
       url: /how-to/
+    - title: GitHub
+      url: https://github.com/redmine-git-hosting/redmine_git_hosting
 
 # Topnav dropdowns
 topnav_dropdowns:
