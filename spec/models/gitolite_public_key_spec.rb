@@ -29,14 +29,8 @@ describe GitolitePublicKey do
     @user2 = create_user 'git_user2'
   end
 
-  # There is an isolation issue in tests.
-  # Try to workaround it...
   def test_user
-    if RedmineGitHosting.old_redmine?
-      'redmine_git_user1_13'
-    else
-      'redmine_git_user1_18'
-    end
+    @user1.gitolite_identifier
   end
 
   describe 'Valid SSH key build' do
