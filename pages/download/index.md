@@ -29,9 +29,9 @@ layout: homepage
     <h2>Requirements</h2>
 
     <ul>
-      <li>Ruby: 2.7+</li>
+      <li>Ruby: 3.4+</li>
       <li>Git: 2.0+</li>
-      <li>Redmine: 5.0+</li>
+      <li>Redmine: 7.0+</li>
       <li>Gitolite: 3.0+</li>
       <li>Database: MySQL, MariaDB or Postgres</li>
     </ul>
