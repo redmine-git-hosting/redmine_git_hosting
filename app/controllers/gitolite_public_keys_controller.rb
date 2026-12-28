@@ -34,7 +34,7 @@ class GitolitePublicKeysController < ApplicationController
   def destroy
     return unless request.delete?
 
-    if @gitolite_public_key.user == @user || @user.admin?
+    if @gitolite_public_key.user == User.current || User.current.admin?
       if @gitolite_public_key.destroy
         destroy_ssh_key @gitolite_public_key
         flash[:notice] = l :notice_public_key_deleted, title: view_context.keylabel(@gitolite_public_key)
@@ -48,7 +48,7 @@ class GitolitePublicKeysController < ApplicationController
   private
 
   def find_user
-    if params[:user_id]
+    if params[:user_id] && params[:user_id] != 'current'
       set_user_from_params
     else
       set_user_from_current_user
@@ -56,8 +56,11 @@ class GitolitePublicKeysController < ApplicationController
   end
 
   def set_user_from_params
-    @user = params[:user_id] == 'current' ? User.current : User.find_by(id: params[:user_id])
+    @user = User.find_by(id: params[:user_id])
     if @user
+      return render_403 unless User.current.admin? || @user == User.current
+      return render_403 if @user == User.current && !User.current.allowed_to_create_ssh_keys?
+
       @cancel_url = @redirect_url = url_for controller: 'users', action: 'edit', id: params[:user_id], tab: 'keys'
     else
       render_404
